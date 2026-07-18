@@ -1,0 +1,3 @@
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'C:\Users\aman\Desktop\JONAS REACT\the-wild-oasis-website\.next\cache\webpack\client-development\1.pack.gz_' -> 'C:\Users\aman\Desktop\JONAS REACT\the-wild-oasis-website\.next\cache\webpack\client-development\1.pack.gz'

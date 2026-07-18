@@ -1,0 +1,24 @@
+
+> the-wild-oasis-website@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3002
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1915ms
+ ○ Compiling /cabins ...
+ ✓ Compiled /cabins in 5s (805 modules)
+ GET / 200 in 6038ms
+ GET /cabins 200 in 6438ms
+ ○ Compiling /cabins/[cabinId] ...
+ ✓ Compiled /cabins/[cabinId] in 1242ms (2959 modules)
+ GET /cabins/41 200 in 2940ms
+ ✓ Compiled in 1280ms (2973 modules)
+ ✓ Compiled in 699ms (2973 modules)
+ GET / 200 in 176ms
+ GET /cabins/41 200 in 1338ms
+ ✓ Compiled in 579ms (1244 modules)
+ ✓ Compiled in 281ms (1244 modules)
+ ✓ Compiled in 319ms (1244 modules)
